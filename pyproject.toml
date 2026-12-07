@@ -1,6 +1,6 @@
 [project]
 name = "teragetcommand_lazalus"
-version = "0.1.0"
+version = "0.1.01"
 description = "Scans a url for file links and downloads them."
 readme = "README.md"
 license = "MIT"
@@ -17,5 +17,5 @@ dependencies = [
 [project.scripts]
 teraget = 'teragetcommand_lazalus.cli:app'
 [build-system]
-requires = ["hatchling >= 1.26"]
+requires = ["hatchling"]
 build-backend = "hatchling.build"
