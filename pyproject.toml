@@ -1,0 +1,21 @@
+[project]
+name = "teragetcommand_lazalus"
+version = "0.1.0"
+description = "Scans a url for file links and downloads them."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+requires-python = ">=3.13"
+authors = [
+    { name="Lazalus", email="luesheh@gmail.com" }
+]
+dependencies = [
+    "bs4>=0.0.2",
+    "requests>=2.34.2",
+    "typer>=0.29.2",
+]
+[project.scripts]
+teraget = 'teragetcommand_lazalus.cli:app'
+[build-system]
+requires = ["hatchling >= 1.26"]
+build-backend = "hatchling.build"
