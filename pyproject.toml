@@ -1,6 +1,6 @@
 [project]
 name = "teragetcommand_lazalus"
-version = "0.1.01"
+version = "0.1.02"
 description = "Scans a url for file links and downloads them."
 readme = "README.md"
 license = "MIT"
